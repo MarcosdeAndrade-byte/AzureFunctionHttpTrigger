@@ -9,7 +9,7 @@
   "author": "Marcos Alexandre",
   "license": "ISC",
   "dependencies": {
-    "@azure/functions": "^3.5.0",
+    "@azure/functions": "^4.16.0",
     "@prisma/client": "^4.11.0",
     "typecript": "^0.0.1-security"
   },
